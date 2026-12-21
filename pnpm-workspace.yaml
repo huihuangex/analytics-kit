@@ -1,0 +1,9 @@
+# pnpm 12 配置：跨项目公共包 workspace（analytics-kit）
+packages:
+  - packages/*
+
+# 放行带构建脚本的依赖（esbuild 安装二进制；ip2region-ts 的 preinstall 是 only-allow pnpm）
+allowBuilds:
+  esbuild: true
+  ip2region-ts: true
+  vue-demi: true

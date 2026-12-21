@@ -1,0 +1,322 @@
+/**
+ * @huihuangex/analytics-react 样式（按需引入一次：@huihuangex/analytics-react/style.css）
+ * 所有规则限定在 .an-dashboard / .an-trend 作用域内，颜色可用 CSS 变量覆盖（--an-accent 等）
+ */
+.an-dashboard {
+    --an-card-bg: #ffffff;
+    --an-border: #e2e8f0;
+    --an-text: #0f172a;
+    --an-muted: #64748b;
+    --an-accent: #2563eb;
+    --an-danger: #dc2626;
+    --an-radius: 10px;
+    --an-trend-views: #2563eb;
+    --an-trend-clicks: #16a34a;
+    --an-trend-visitors: #f59e0b;
+    color: var(--an-text);
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+.an-dashboard .an-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.8rem;
+    margin-bottom: 0.9rem;
+}
+.an-dashboard .an-title {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 650;
+}
+.an-dashboard .an-desc {
+    margin: 0.25rem 0 0;
+    max-width: 50rem;
+}
+.an-dashboard .an-chip-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+.an-dashboard .an-chip {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--an-border);
+    color: var(--an-muted);
+    font-size: 0.78rem;
+}
+.an-dashboard .an-card {
+    background: var(--an-card-bg);
+    border: 1px solid var(--an-border);
+    border-radius: var(--an-radius);
+}
+.an-dashboard .an-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem 0.9rem;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1rem;
+}
+.an-dashboard .an-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-width: 8.5rem;
+    flex: 0 0 auto;
+    font-size: 0.78rem;
+    color: var(--an-muted);
+    margin: 0;
+}
+.an-dashboard .an-field--text {
+    flex: 1 1 16rem;
+}
+.an-dashboard .an-keyword-row {
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+}
+.an-dashboard .an-keyword-row .an-input {
+    flex: 1 1 8rem;
+    min-width: 0;
+}
+.an-dashboard .an-select,
+.an-dashboard .an-input {
+    min-width: 8.5rem;
+    padding: 0.38rem 0.5rem;
+    border: 1px solid var(--an-border);
+    border-radius: 6px;
+    background: var(--an-card-bg);
+    color: inherit;
+    font: inherit;
+    font-size: 0.86rem;
+}
+.an-dashboard .an-btn {
+    padding: 0.42rem 0.8rem;
+    border: 1px solid var(--an-border);
+    border-radius: 6px;
+    background: var(--an-card-bg);
+    color: inherit;
+    font: inherit;
+    font-size: 0.86rem;
+    cursor: pointer;
+}
+.an-dashboard .an-btn--sm {
+    padding: 0.28rem 0.6rem;
+    font-size: 0.8rem;
+}
+.an-dashboard .an-btn--primary {
+    background: var(--an-accent);
+    border-color: var(--an-accent);
+    color: #fff;
+}
+.an-dashboard .an-btn:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+.an-dashboard .an-empty {
+    padding: 1.4rem 1rem;
+    text-align: center;
+    color: var(--an-muted);
+    border: 1px dashed var(--an-border);
+    border-radius: var(--an-radius);
+    margin: 0 0 1rem;
+}
+.an-dashboard .an-state {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.an-dashboard .an-state p {
+    margin: 0;
+    color: var(--an-danger);
+}
+.an-dashboard .an-stat-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+    margin-bottom: 1rem;
+}
+.an-dashboard .an-stat-card {
+    background: var(--an-card-bg);
+    border: 1px solid var(--an-border);
+    border-radius: var(--an-radius);
+    padding: 0.9rem 1.05rem;
+}
+.an-dashboard .an-stat-num {
+    font-size: 1.7rem;
+    font-weight: 650;
+    line-height: 1.2;
+}
+.an-dashboard .an-stat-label {
+    color: var(--an-muted);
+    font-size: 0.82rem;
+    margin-top: 0.2rem;
+}
+.an-dashboard .an-stat-sub {
+    color: var(--an-muted);
+    font-size: 0.76rem;
+    margin-top: 0.35rem;
+}
+.an-dashboard .an-block {
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 1rem;
+}
+.an-dashboard .an-block-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.8rem;
+    margin-bottom: 0.6rem;
+}
+.an-dashboard .an-muted {
+    color: var(--an-muted);
+    font-size: 0.82rem;
+}
+.an-dashboard .an-top-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    margin-bottom: 1rem;
+}
+.an-dashboard .an-top-grid .an-block {
+    margin-bottom: 0;
+}
+.an-dashboard .an-top-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+.an-dashboard .an-top-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    font-size: 0.88rem;
+}
+.an-dashboard .an-top-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.an-dashboard .an-top-count {
+    color: var(--an-muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.82rem;
+}
+.an-dashboard .an-table-wrap {
+    overflow-x: auto;
+}
+.an-dashboard .an-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.84rem;
+}
+.an-dashboard .an-table th,
+.an-dashboard .an-table td {
+    padding: 0.5rem 0.55rem;
+    border-bottom: 1px solid var(--an-border);
+    text-align: left;
+    vertical-align: top;
+}
+.an-dashboard .an-table th {
+    color: var(--an-muted);
+    font-weight: 500;
+    white-space: nowrap;
+}
+.an-dashboard .an-badge {
+    display: inline-block;
+    padding: 0.05rem 0.45rem;
+    border-radius: 4px;
+    border: 1px solid var(--an-border);
+    font-size: 0.76rem;
+    white-space: nowrap;
+}
+.an-dashboard .an-badge--on {
+    border-color: var(--an-accent);
+    color: var(--an-accent);
+}
+.an-dashboard .an-path {
+    word-break: break-all;
+}
+.an-dashboard .an-sub {
+    margin-top: 0.15rem;
+    word-break: break-all;
+}
+.an-dashboard .an-nowrap {
+    white-space: nowrap;
+}
+.an-dashboard .an-none {
+    padding: 0.6rem 0;
+    margin: 0;
+}
+.an-dashboard .an-pager {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.6rem;
+    padding-top: 0.7rem;
+}
+
+/* 趋势图（TrendBars 在 .an-dashboard 内使用） */
+.an-dashboard .an-trend,
+.an-trend {
+    width: 100%;
+}
+.an-trend .an-trend-legend {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--an-muted, #64748b);
+    font-size: 0.8rem;
+    margin-bottom: 0.4rem;
+}
+.an-trend .an-trend-dot {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 2px;
+    display: inline-block;
+    margin-left: 0.6rem;
+}
+.an-trend .an-trend-dot:first-child {
+    margin-left: 0;
+}
+.an-trend .an-trend-dot--views {
+    background: var(--an-trend-views, #2563eb);
+}
+.an-trend .an-trend-dot--clicks {
+    background: var(--an-trend-clicks, #16a34a);
+}
+.an-trend .an-trend-dot--visitors {
+    background: var(--an-trend-visitors, #f59e0b);
+}
+.an-trend .an-trend-svg {
+    width: 100%;
+    height: auto;
+}
+.an-trend .an-trend-grid {
+    stroke: var(--an-border, #e2e8f0);
+    stroke-width: 1;
+    stroke-dasharray: 3 4;
+}
+.an-trend .an-trend-baseline {
+    stroke: var(--an-border, #e2e8f0);
+    stroke-width: 1;
+}
+.an-trend .an-trend-axis {
+    fill: var(--an-muted, #64748b);
+    font-size: 10px;
+}
+.an-trend .an-trend-bar--views {
+    fill: var(--an-trend-views, #2563eb);
+}
+.an-trend .an-trend-bar--clicks {
+    fill: var(--an-trend-clicks, #16a34a);
+}
+.an-trend .an-trend-bar--visitors {
+    fill: var(--an-trend-visitors, #f59e0b);
+}

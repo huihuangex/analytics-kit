@@ -1,0 +1,12 @@
+node_modules/
+coverage/
+*.tsbuildinfo
+.DS_Store
+dist/
+# 业务项目通过 GitHub 依赖子目录消费，包产物需随仓库提交
+!packages/core/dist/
+!packages/core/dist/**
+!packages/vue/dist/
+!packages/vue/dist/**
+!packages/react/dist/
+!packages/react/dist/**
