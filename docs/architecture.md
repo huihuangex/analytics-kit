@@ -32,7 +32,7 @@
 
 | 分歧 | 公共层统一规则 | 兼容开关 |
 | --- | --- | --- |
-| 卡片是否受站点/地区筛选影响 | 默认跟随筛选（黑火 / 星语） | `createAnalyticsStore({ scopeCards: false })` 复现 ahagil 全局卡片 |
+| 卡片是否受站点/地区筛选影响 | 默认跟随筛选（黑火 / 星语 / ahagil 三站现已统一） | `createAnalyticsStore({ scopeCards: false })` 可配置为全局卡片（当前无站点使用） |
 | 非法 custom 区间 | 默认宽松：回落近 7 天，`from>to` 自动交换，超长截到 366 天 | `resolveAnalyticsRange(..., { strict: true })` 抛 `RangeError`（黑火转 400） |
 | 单批事件含非法条目 | 默认整批拒绝 400 | `parseCollectBody(body, { mode: 'filter' })` 丢弃非法条目 |
 | 单批超 10 条 | 默认整批拒绝 400 | `parseCollectBody(body, { maxBatch: 'truncate' })` 截断 |
