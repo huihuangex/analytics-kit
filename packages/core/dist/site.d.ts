@@ -8,7 +8,7 @@
  */
 /** 站点标识只允许小写字母/数字/下划线/连字符，长度 1-32 */
 export declare const SITE_PATTERN: RegExp;
-/** 归一化站点标识：合法返回小写值，非法/空返回空串 */
+/** 归一化站点标识：合法返回小写值，非法/空/超长返回空串（不截断：超长视为非法，避免静默改写标识） */
 export declare function normalizeSiteKey(value: unknown): string;
 /** 归一化站点标识：非法或空归 unknown（后端只接受这个函数的输出） */
 export declare function normalizeAnalyticsSite(value: unknown): string;

@@ -1,6 +1,6 @@
 {
   "name": "analytics-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "跨项目访问统计公共层：纯逻辑核心 + SQL 存储适配 + 浏览器埋点内核 + Vue / React 看板壳",
@@ -28,3 +28,4 @@
     "vue-tsc": "^3.3.13"
   }
 }
+

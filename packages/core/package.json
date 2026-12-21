@@ -1,6 +1,6 @@
 {
   "name": "@huihuangex/analytics-core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "analytics-kit 纯逻辑核心：采集校验、时间口径、UA/IP/站点派生、筛选解析、限流、SQL 存储适配、浏览器埋点内核",

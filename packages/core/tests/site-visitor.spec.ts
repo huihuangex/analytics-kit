@@ -14,6 +14,8 @@ describe('站点标识解析', () => {
     it('站点标识白名单', () => {
         expect(normalizeSiteKey(' ECS ')).toBe('ecs');
         expect(normalizeSiteKey('bad site!')).toBe('');
+        expect(normalizeSiteKey('a'.repeat(33))).toBe('');
+        expect(normalizeAnalyticsSite('a'.repeat(33))).toBe('unknown');
         expect(normalizeAnalyticsSite(undefined)).toBe('unknown');
     });
 

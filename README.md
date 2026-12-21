@@ -54,9 +54,9 @@ pnpm build
 业务项目通过 GitHub tag / commit 依赖本仓库，不使用本机绝对路径：
 
 ```json
-"@huihuangex/analytics-core": "github:huihuangex/analytics-kit#v0.1.0&path:/packages/core",
-"@huihuangex/analytics-vue": "github:huihuangex/analytics-kit#v0.1.0&path:/packages/vue",
-"@huihuangex/analytics-react": "github:huihuangex/analytics-kit#v0.1.0&path:/packages/react"
+"@huihuangex/analytics-core": "github:huihuangex/analytics-kit#v0.1.1&path:/packages/core",
+"@huihuangex/analytics-vue": "github:huihuangex/analytics-kit#v0.1.1&path:/packages/vue",
+"@huihuangex/analytics-react": "github:huihuangex/analytics-kit#v0.1.1&path:/packages/react"
 ```
 
 - `vue` / `react` 包构建时已内含 core 运行时逻辑，业务项目只需安装对应框架包（宿主提供 Vue / React）。

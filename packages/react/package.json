@@ -1,6 +1,6 @@
 {
   "name": "@huihuangex/analytics-react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "analytics-kit React / Next 适配：VisitTracker 埋点、useAnalyticsDashboard、访问趋势与看板组件",
