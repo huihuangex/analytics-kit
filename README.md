@@ -4,6 +4,18 @@
 
 底层能力全部收敛在本仓库：纯逻辑与 SQL 存储适配（SQLite / PostgreSQL）、浏览器埋点内核、Vue 3 看板壳、React 看板壳。
 
+## 使用方项目
+
+当前共有三个站点接入本仓库（均锁定 `v0.1.1` 标签）：
+
+| 项目 | 仓库 | 技术栈 | 依赖包 | 接入位置（主要） |
+| --- | --- | --- | --- | --- |
+| ahagil | `git@github.com:huihuangex/ahagil.git` | Nuxt 3 + Express + SQLite(better-sqlite3) | `@huihuangex/analytics-core`、`@huihuangex/analytics-vue` | 服务端：`backend/lib/analytics-utils.ts`、`backend/modules/analytics-store.ts`、`backend/routes/analytics.ts`、`backend/routes/admin.ts`、`backend/lib/geo.ts`、`backend/lib/rate-limit.ts`、`shared/analytics-site.ts`；前端：`frontend/plugins/analytics.client.ts`、`frontend/pages/admin/analytics.vue` |
+| 黑火智能官网 | `git@github.com:huihuangex/blackfirenuxt.git` | Nuxt 3 + Express + SQLite(better-sqlite3) + Drizzle | `@huihuangex/analytics-core`、`@huihuangex/analytics-vue` | 服务端：`backend/db/analytics.ts`、`backend/routes/analytics.ts`、`backend/routes/admin/analytics.ts`、`backend/lib/geo.ts`、`backend/index.ts`；前端：`frontend/server/utils/analytics-site.ts`、`frontend/plugins/analytics.client.ts`、`frontend/pages/admin/analytics/index.vue` |
+| 星语科技站 | `git@github.com:huihuangex/starwhisper.git` | Next.js(Payload CMS) + Drizzle + PostgreSQL（测试用 SQLite） | `@huihuangex/analytics-core`、`@huihuangex/analytics-react` | 服务端：`src/lib/analytics/{db,store,schema,range,filters,parseEvent,region,resolveSite}.ts`（薄适配，经 `db.ts` 的 `createAnalyticsSqlClient` 接 drizzle）；前端：`src/components/admin/analytics/AnalyticsDashboard.tsx`、`src/components/frontend/VisitTracker.tsx` |
+
+> 新增接入项目时，请在此表补充一行（项目名、仓库、依赖包、接入位置），并保持依赖声明为 GitHub tag + 子目录路径。
+
 ## 包结构
 
 ```text
